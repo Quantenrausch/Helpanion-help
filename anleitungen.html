@@ -42,6 +42,7 @@
   <a href="#einheiten">Einheiten bearbeiten, verschieben, löschen</a>
   <a href="#trainingstage-einfuegen">Einheiten aus einem anderen Plan, neuer Durchlauf</a>
   <a href="#geraete">Geräte und Varianten</a>
+  <a href="#gewichte-geraet">Gewichte dieses Geräts</a>
   <a href="#zusatz-gegengewicht">Zusatzgewicht und Gegengewicht</a>
   <a href="#abweichen">Im Training abweichen</a>
   <a href="#nachher">Nach dem Training: Abschlusskarte und Erfolge</a>
@@ -230,6 +231,16 @@
 </ul>
 <p class="tip">Neue Geräte kommen meist mit einem KI-Plan: Die KI nennt zu jeder Übung das Gerät, bekannte erkennt die App still, ähnliche fragt sie in der Vorschau nach („Geräte zuordnen“). Ältere Übungen aus dem Bestand wie „Bankdrücken mit Kurzhanteln“ sind seit dieser Version Varianten von „Bankdrücken“ – Sätze und Werte sind dabei erhalten geblieben, und Pläne behalten ihre Namen.</p>
 
+<h2 id="gewichte-geraet">Gewichte dieses Geräts</h2>
+<p>Geräte haben selten ein gleichmäßiges Raster – der Latzug im Studio kennt vielleicht 42,5 · 45 · 47 · 49,5 kg. Helpanion lernt die einstellbaren Gewichte aus deinen Sätzen: jedes Gewicht, das du an einer Variante (Übung + Gerät) schon einmal eingetragen hast, gilt dort als bekannt. Pflegen musst du dafür nichts.</p>
+<ul>
+  <li><strong>Vorschlag rastet ein:</strong> Liegt ein bekanntes Gewicht höchstens 3 % neben dem errechneten Vorschlag, schlägt die App dieses vor – in die Richtung, in die die Rechnung will (ein Vorschlag nach oben fällt nicht auf das Gewicht von letztem Mal zurück).</li>
+  <li><strong>„~“ heißt ungefähr:</strong> Ein errechnetes Gewicht, das du an diesem Gerät noch nie gewählt hast, steht mit Tilde da, z. B. <span class="ui">~ 63,0 kg</span> – im Vorschlag, in der Vorbelegung, bei <span class="ui">Nächster Satz</span> und auf der Uhr. Nimm das nächste Gewicht, das sich am Gerät einstellen lässt. Sobald du es einmal eingetragen hast, entfällt die Tilde. An einem neuen Gerät trägt deshalb anfangs jeder Vorschlag eine.</li>
+  <li><strong>Schon gewählt an diesem Gerät:</strong> Unter dem Gewichts-Stepper stehen die vier bekannten Gewichte, die dem eingestellten am nächsten liegen, als Tasten (bei Maschinen die Zuladung, das eingestellte mit Häkchen). Ein Tipp stellt das Gewicht ein und speichert sofort. In sehr niedrigen Fenstern fehlt die Zeile.</li>
+  <li><strong>± und freie Eingabe:</strong> ± ändert weiter um 0,5 kg (1 lb); ein Wert daneben springt zuerst auf den nächsten Rasterwert. Für Gewichte neben dem Raster, etwa 17,25 kg am Kabelzug, tippst du auf die Zahl → <span class="ui">Gewicht eingeben</span>. Getippter Text geht beim Schließen nicht still verloren, die App fragt <span class="ui">Änderungen verwerfen?</span>.</li>
+</ul>
+<p class="tip">Nicht bei Zusatz- oder Gegengewicht und nicht bei Übungen ohne Gerät. Back-off-, Drop- und Einstellsätze rasten nicht ein. Die Funktion ist eine Probe – ob sie bleibt, entscheidet sich nach dem Ausprobieren.</p>
+
 <h2 id="zusatz-gegengewicht">Zusatzgewicht und Gegengewicht</h2>
 <p>Klimmzug, Dips und andere Körpergewichts-Übungen lassen sich schwerer oder leichter machen. Beides ist ein eigenes Gerät und damit eine eigene Variante der Übung.</p>
 <ul>
@@ -297,6 +308,7 @@
   <a href="#en-sessions">Editing, moving and deleting sessions</a>
   <a href="#en-insert-days">Sessions from another plan, new run</a>
   <a href="#en-equipment">Equipment and variants</a>
+  <a href="#en-known-weights">Weights of this equipment</a>
   <a href="#en-added-assisted">Added weight and assistance</a>
   <a href="#en-deviate">Deviating during a workout</a>
   <a href="#en-after">After training: summary card and awards</a>
@@ -484,6 +496,16 @@
   <li><strong>History:</strong> in the exercise history choose <span class="ui">All equipment</span> or one piece at the top; records are shown per piece of equipment only.</li>
 </ul>
 <p class="tip">New equipment usually arrives with an AI plan: the AI names the equipment of every exercise, the app recognises known ones silently and asks about similar ones in the preview. Older library exercises such as “Dumbbell Bench Press” are now variants of “Bench Press” – sets and values were kept, and plans keep their names.</p>
+
+<h2 id="en-known-weights">Weights of this equipment</h2>
+<p>Equipment rarely follows an even grid – the lat pulldown at your gym may offer 42.5 · 45 · 47 · 49.5 kg. Helpanion learns the weights you can set from your sets: every weight you have logged on a variant (exercise + equipment) counts as known there. Nothing to maintain.</p>
+<ul>
+  <li><strong>Suggestion snaps:</strong> if a known weight lies within 3 % of the calculated suggestion, the app suggests that one – in the direction the calculation points (a suggestion upwards does not fall back to last time’s weight).</li>
+  <li><strong>“~” means approximate:</strong> a calculated weight you have never used on this equipment is shown with a tilde, e.g. <span class="ui">~ 63.0 kg</span> – in the suggestion, the prefilled weight, <span class="ui">Next set</span> and on the watch. Pick the nearest weight you can set. Once you have logged it, the tilde disappears; on new equipment every suggestion carries one at first.</li>
+  <li><strong>Used before on this equipment:</strong> below the weight stepper the four known weights closest to the current one appear as buttons (for machines the added load, the current one with a check mark). A tap sets the weight and saves it right away. Very short windows leave the row out.</li>
+  <li><strong>± and free entry:</strong> ± still steps by 0.5 kg (1 lb); a value off the grid first jumps to the next grid value. For weights off the grid, such as 17.25 kg on a cable, tap the number → <span class="ui">Enter weight</span>. Typed text is never lost silently – the app asks <span class="ui">Discard changes?</span> first.</li>
+</ul>
+<p class="tip">Not for added weight or assistance and not for exercises without equipment. Back-off, drop and test sets do not snap. The feature is a trial – whether it stays will be decided after trying it out.</p>
 
 <h2 id="en-added-assisted">Added weight and assistance</h2>
 <p>Pull-ups, dips and other bodyweight exercises can be made harder or easier. Both are their own equipment and therefore their own variant of the exercise.</p>
